@@ -1,1 +1,1 @@
-Making a Probability model to predict results
+Defining the hypothesis and testing the condition for Paul The Octopus 

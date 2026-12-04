@@ -1,1 +1,1 @@
-Defining the hypothesis and testing the condition for Paul The Octopus 
+Defining the hypothesis and testing the confidence for Paul The Octopus 
